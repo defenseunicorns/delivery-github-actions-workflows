@@ -29,7 +29,7 @@ jobs:
         env:
           TOKEN: ${{ secrets.TOKEN }}
 
-      - uses: googleapis/release-please-action@16a9c90856f42705d54a6fda1823352bdc62cf38 # v4
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5
         with:
           token: ${{ secrets.token || steps.get_installation_token.outputs.token }}
           command: manifest
